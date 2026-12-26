@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+groq
+tavily-python
+google-api-python-client
+google-auth-oauthlib
+tzdata
